@@ -1182,11 +1182,11 @@
       <article class="feature" aria-labelledby="cs-title">
         <div class="feature-banner">
           <p class="award"><span class="award-icon" aria-hidden="true"><svg class="i"><use href="#i-doc"/></svg></span><span class="award-text"><strong>Research project</strong><span>Rutgers · Computer &amp; Society</span></span></p>
-          <span class="chip chip-team">Research showcase</span>
+          <span class="chip chip-team">Interactive AI app</span>
         </div>
         <div class="feature-body">
           <h3 id="cs-title">CellScry AI</h3>
-          <p class="feature-lede">Counting white blood cell types on a stained blood smear is skilled, repetitive work. CellScry asks how far a small neural network can help, and where it should not be trusted. It finds each white blood cell in a smear photo, names its type, shows what the model looked at, and flags images unlike anything it was trained on so a person reviews them.</p>
+          <p class="feature-lede">Counting white blood cell types on a stained blood smear is skilled, repetitive work. CellScry is an interactive AI research app that asks how far a small neural network can help, and where it should not be trusted. Upload a single-cell image or a whole smear photo: it automatically finds each white blood cell, names its type with a confidence score, shows what the model looked at, marks uncertain cells for review, and hides the type for images unlike anything it was trained on. A person confirms, corrects or rejects each result.</p>
           <div class="contrib">
             <h4 class="label-sm">What I built</h4>
             <ol>
@@ -1197,13 +1197,13 @@
             </ol>
           </div>
           <p class="result"><span class="label-sm">Result</span><strong>94.3%</strong> accuracy (95% CI 93.3–95.1%, macro-F1 <strong>0.889</strong>) on <strong>2,358</strong> held-out images from unseen slides, against <strong>77.2%</strong> for the rule-based baseline. On images from a different microscope it fell to <strong>59.6%</strong>. The input check flagged <strong>129 of the 135</strong> test errors for review, yet <strong>32</strong> errors still had 90%+ confidence: a high score is not proof of a right answer.</p>
-          <p class="team-note">An educational research project, not a medical device; it must not be used for diagnosis. Public AI analysis is turned off while dataset licensing is confirmed. The site shows the research, evaluation and findings. Data: Raabin-WBC (Kouzehkanan et al., <em>Scientific Reports</em>, 2022); full dataset and model credits are on the project site.</p>
+          <p class="team-note">An educational research project, not a medical device; it must not be used for diagnosis. It works best on images like its training data and is often unreliable on other labs' microscopes. Free and non-commercial. Data: Raabin-WBC (Kouzehkanan et al., <em>Scientific Reports</em>, 2022), model hosted with permission from the Raabin-Data Research Team, which does not endorse the project; full dataset and model credits are on the project site.</p>
           <div class="stack-row">
             <p class="label-sm">My stack</p>
             <ul class="tags" translate="no" aria-label="Technologies I used"><li>Python</li><li>PyTorch</li><li>torchvision</li><li>FastAPI</li><li>Next.js</li><li>TypeScript</li><li>Vercel</li></ul>
           </div>
           <div class="feature-links">
-            <a class="btn btn-primary btn-sm" href="https://cellscry.aakashmunawar.com" target="_blank" rel="noopener noreferrer">View Research Project<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">(CellScry AI, opens in a new tab)</span></a>
+            <a class="btn btn-primary btn-sm" href="https://cellscry.aakashmunawar.com" target="_blank" rel="noopener noreferrer">Try the Live App<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">(CellScry AI, opens in a new tab)</span></a>
           </div>
         </div>
         <div class="feature-art" aria-hidden="true">
