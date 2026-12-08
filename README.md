@@ -20,6 +20,14 @@ Personal portfolio site for Aakash Munawar — CS student at Rutgers University�
 - `projects/` — source for the projects shown on the site. Each one has its own README, and the
   live ones deploy separately (see each project's README).
 
+## CellScry AI (featured)
+
+The featured CellScry AI section links to **https://cellscry.aakashmunawar.com**, a separate Vercel project
+from a private repository (it is not in `projects/`). It is an educational research project, not a medical
+device. Public AI analysis is turned off while dataset licensing is confirmed, so the site is a research
+showcase. Its metrics come from the project's own experiment outputs. The section's art is an illustration;
+no dataset images, screenshots of cells or model files appear on this site.
+
 ## Previewing locally
 
 No build step or dependencies:

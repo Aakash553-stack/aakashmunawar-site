@@ -1178,6 +1178,67 @@
 
       <div style="height:clamp(48px, 7vw, 72px)"></div>
 
+      <!-- Featured: CellScry AI (course research project) -->
+      <article class="feature" aria-labelledby="cs-title">
+        <div class="feature-banner">
+          <p class="award"><span class="award-icon" aria-hidden="true"><svg class="i"><use href="#i-doc"/></svg></span><span class="award-text"><strong>Research project</strong><span>Rutgers · Computer &amp; Society</span></span></p>
+          <span class="chip chip-team">Research showcase</span>
+        </div>
+        <div class="feature-body">
+          <h3 id="cs-title">CellScry AI</h3>
+          <p class="feature-lede">Counting white blood cell types on a stained blood smear is skilled, repetitive work. CellScry asks how far a small neural network can help, and where it should not be trusted. It finds each white blood cell in a smear photo, names its type, shows what the model looked at, and flags images unlike anything it was trained on so a person reviews them.</p>
+          <div class="contrib">
+            <h4 class="label-sm">What I built</h4>
+            <ol>
+              <li><div><strong>A cell classifier and an honest baseline</strong><span>A ResNet18 fine-tuned in PyTorch on Raabin-WBC, tested on slides it never saw in training, against a hand-written rule-based baseline.</span></div></li>
+              <li><div><strong>Full-smear detection</strong><span>A Faster R-CNN detector that finds each cell in a whole smear photo and passes the crops to the classifier.</span></div></li>
+              <li><div><strong>Explanations and a reliability check</strong><span>Grad-CAM heatmaps, a Mahalanobis-distance input check that flags unfamiliar images, and a calibration study of the model's confidence.</span></div></li>
+              <li><div><strong>Human review and a secure web app</strong><span>Confirm, correct or reject every prediction. FastAPI and Next.js, deployed on Vercel with a private inference service, strict upload checks and no stored images.</span></div></li>
+            </ol>
+          </div>
+          <p class="result"><span class="label-sm">Result</span><strong>94.3%</strong> accuracy (95% CI 93.3–95.1%, macro-F1 <strong>0.889</strong>) on <strong>2,358</strong> held-out images from unseen slides, against <strong>77.2%</strong> for the rule-based baseline. On images from a different microscope it fell to <strong>59.6%</strong>. The input check flagged <strong>129 of the 135</strong> test errors for review, yet <strong>32</strong> errors still had 90%+ confidence: a high score is not proof of a right answer.</p>
+          <p class="team-note">An educational research project, not a medical device; it must not be used for diagnosis. Public AI analysis is turned off while dataset licensing is confirmed. The site shows the research, evaluation and findings. Data: Raabin-WBC (Kouzehkanan et al., <em>Scientific Reports</em>, 2022); full dataset and model credits are on the project site.</p>
+          <div class="stack-row">
+            <p class="label-sm">My stack</p>
+            <ul class="tags" translate="no" aria-label="Technologies I used"><li>Python</li><li>PyTorch</li><li>torchvision</li><li>FastAPI</li><li>Next.js</li><li>TypeScript</li><li>Vercel</li></ul>
+          </div>
+          <div class="feature-links">
+            <a class="btn btn-primary btn-sm" href="https://cellscry.aakashmunawar.com" target="_blank" rel="noopener noreferrer">View Research Project<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">(CellScry AI, opens in a new tab)</span></a>
+          </div>
+        </div>
+        <div class="feature-art" aria-hidden="true">
+          <div class="workspace">
+            <div class="ws-bar"><b>smear.jpg</b><span class="ws-score">● Needs review</span></div>
+            <div class="ws-body">
+              <div class="ws-page">
+                <svg viewBox="0 0 200 170" width="100%" focusable="false">
+                  <defs><radialGradient id="cs-cam"><stop offset="0" stop-color="#ff8a5c" stop-opacity=".75"/><stop offset=".55" stop-color="#ffd166" stop-opacity=".35"/><stop offset="1" stop-color="#69a7ff" stop-opacity="0"/></radialGradient></defs>
+                  <g fill="rgba(232,170,180,.16)" stroke="rgba(232,170,180,.32)">
+                    <circle cx="22" cy="24" r="13"/><circle cx="58" cy="16" r="12"/><circle cx="172" cy="20" r="13"/><circle cx="140" cy="44" r="12"/><circle cx="18" cy="78" r="12"/><circle cx="100" cy="80" r="13"/><circle cx="182" cy="92" r="12"/><circle cx="40" cy="140" r="13"/><circle cx="96" cy="150" r="12"/><circle cx="160" cy="150" r="13"/><circle cx="128" cy="112" r="11"/><circle cx="70" cy="104" r="11"/>
+                  </g>
+                  <circle cx="62" cy="54" r="24" fill="url(#cs-cam)"/>
+                  <circle cx="62" cy="54" r="15" fill="rgba(150,120,220,.38)" stroke="rgba(190,170,255,.6)"/>
+                  <path d="M55 48c5-4 12-2 13 4s-6 8-9 5 3-7 6-3" fill="none" stroke="rgba(120,80,200,.9)" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="40" y="32" width="44" height="44" rx="4" fill="none" stroke="#69a7ff" stroke-width="1.6"/>
+                  <circle cx="152" cy="118" r="13" fill="rgba(150,120,220,.32)" stroke="rgba(190,170,255,.5)"/>
+                  <circle cx="152" cy="118" r="7" fill="rgba(120,80,200,.75)"/>
+                  <rect x="134" y="100" width="36" height="36" rx="4" fill="none" stroke="#ffd166" stroke-width="1.6" stroke-dasharray="4 3"/>
+                </svg>
+              </div>
+              <div class="ws-list">
+                <div class="ws-item on"><i>Detected cell</i><div class="ws-line" style="width:88%"></div><div class="ws-line" style="width:58%"></div></div>
+                <div class="ws-item"><i>Grad-CAM</i><div class="ws-line" style="width:76%"></div></div>
+                <div class="ws-item"><i>Input check</i><div class="ws-line" style="width:70%"></div></div>
+                <div class="ws-item"><i>Human review</i><div class="ws-line" style="width:80%"></div><div class="ws-actions"><span></span><span></span></div></div>
+              </div>
+            </div>
+          </div>
+          <span class="ws-caption">Illustration</span>
+        </div>
+      </article>
+
+      <div style="height:clamp(48px, 7vw, 72px)"></div>
+
       <div class="filters" role="group" aria-label="Filter projects">
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
